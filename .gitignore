@@ -1,0 +1,4 @@
+.claude/context/screenshots/active/*
+.claude/context/screenshots/inbox/*
+!.claude/context/screenshots/active/.gitkeep
+!.claude/context/screenshots/inbox/.gitkeep
