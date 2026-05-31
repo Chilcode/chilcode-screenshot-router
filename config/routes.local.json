@@ -1,0 +1,21 @@
+{
+  "sourceDirectory": "%USERPROFILE%\\Pictures\\Screenshots",
+  "defaultTarget": "..\\.claude\\context\\screenshots\\inbox",
+  "extensions": [".png", ".jpg", ".jpeg", ".webp"],
+  "routes": [
+    {
+      "name": "chilcode-warp",
+      "priority": 100,
+      "processNameRegex": "^Warp$",
+      "windowTitleRegex": "(?i)chilcode",
+      "target": "..\\.claude\\context\\screenshots\\active"
+    },
+    {
+      "name": "chilcode-vscode",
+      "priority": 90,
+      "processNameRegex": "^(Code|Code - Insiders)$",
+      "windowTitleRegex": "(?i)chilcode",
+      "target": "..\\.claude\\context\\screenshots\\active"
+    }
+  ]
+}
